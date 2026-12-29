@@ -1,6 +1,6 @@
-# EBRO · UC1614 — Simulador funcional
+# EBRO | WebPicking + P2L + AGV Simulator (UC1614)
 
-Simulador de reunión para explorar la integración de WebPicking, Pick-to-Light y AGV Fleet Manager. No es una aplicación productiva ni una especificación aprobada. Funciona offline, sin servidores, instalaciones, librerías externas ni conexiones con sistemas reales.
+Simulador de reunión para explorar la integración de WebPicking, Pick-to-Light (P2L) y AGV Fleet Manager. No es una aplicación productiva ni una especificación aprobada. Funciona offline, sin servidores, instalaciones, librerías externas ni conexiones con sistemas reales.
 
 ## Principio de funcionamiento (sin mapa en GIMM-WP)
 
